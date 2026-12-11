@@ -6,11 +6,11 @@ I’m passionate about technology, software development, and continuous learning
 
 About Me
 
-- 🌱 Constantly learning and exploring new technologies.
-- 💻 Interested in software development and programming.
-- 🧠 Focused on logical thinking and problem-solving.
-- 🔍 Curious about how things work behind the scenes.
-- 🚀 Committed to consistent growth and hands-on practice.
+- Constantly learning and exploring new technologies.
+- Interested in software development and programming.
+- Focused on logical thinking and problem-solving.
+- Curious about how things work behind the scenes.
+- Committed to consistent growth and hands-on practice.
 
 Current Focus
 
