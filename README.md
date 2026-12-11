@@ -1,17 +1,33 @@
 Jay Tiwari
-Aspiring Software Developer | Continuous Learner | Problem Solver
-I’m building my foundation in software development through focused learning, hands-on practice, and consistent experimentation. I’m interested in understanding how things work, writing clean and useful code, and turning what I learn into practical projects.
+
+Aspiring Software Developer | Tech Enthusiast | Lifelong Learner
+
+I’m passionate about technology, software development, and continuous learning. Currently focused on strengthening my programming fundamentals, developing problem-solving skills, and turning knowledge into practical projects.
+
+About Me
+
+- 🌱 Constantly learning and exploring new technologies.
+- 💻 Interested in software development and programming.
+- 🧠 Focused on logical thinking and problem-solving.
+- 🔍 Curious about how things work behind the scenes.
+- 🚀 Committed to consistent growth and hands-on practice.
+
 Current Focus
-Strengthening programming fundamentals and problem-solving skills
-Learning development tools and workflows
-Building small, practical projects to apply new concepts
-Improving code quality through iteration and feedback
-How I Work
-Curiosity first: I ask questions and explore beyond the surface.
-Learn by building: I turn concepts into working experiments and projects.
-Consistency over shortcuts: I value steady progress and long-term improvement.
-Resilience: I treat mistakes and difficult problems as part of the process.
-What You'll Find Here
-This profile is a record of my development journey: practice repositories, experiments, and projects that reflect what I’m learning and building.
-Learn deliberately. Build thoughtfully. Improve continuously.
-Thanks for stopping by.
+
+- Programming Fundamentals
+- Data Structures & Algorithms
+- Software Development
+- Problem Solving
+- Building Practical Projects
+
+My Principles
+
+- Learn with curiosity.
+- Code with purpose.
+- Improve through practice.
+- Embrace challenges.
+- Never stop growing.
+
+---
+
+"Consistency builds progress. Curiosity drives innovation."
