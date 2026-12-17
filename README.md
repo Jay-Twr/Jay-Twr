@@ -27,7 +27,7 @@ My Principles
 - Improve through practice.
 - Embrace challenges.
 - Never stop growing.
-
+  ---
 - **Email:** [jaytiwari2608@gmail.com@gmail]()
 - **LinkedIn:** [Jay Tiwari](https://linkedin.com/in/jay-tiwari-9760b6456)
 ---
